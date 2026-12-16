@@ -10,13 +10,13 @@ authors:
   - family-names: "Wibowo"
     given-names: "Sigit B."
 license: MIT
-version: "1.4.5-final-k384"
+version: "1.5.0"
 doi: 10.5281/zenodo.21805962
-date-released: 2026-10-24
+date-released: 2026-10-27
 repository-code: "https://github.com/asroni0007/pq-cbas-dsh-vc"
 preferred-citation:
   type: article
-  title: "What Post-Quantum Authentication Costs in a VANET: Measuring ML-DSA-65 Across Device Classes in a Certificate-Based Batched-Verification Framework"
+  title: "Efficiency versus Security Level of Post-Quantum Signatures in Vehicular Networks: Measuring the NIST Lattice Signature Standard Across Device Classes"
   authors:
     - family-names: "Asroni"
       given-names: "Asroni"

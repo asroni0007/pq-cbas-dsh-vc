@@ -1,8 +1,8 @@
-# PQ-CBAS-DSH — Research Artifact (v1.4.5, final κ = 384 profile)
+# PQ-CBAS-DSH — Research Artifact (v1.5.0, final κ = 384 profile)
 
 Reproducible measurement artifact for:
 
-> **What Post-Quantum Authentication Costs in a VANET: Measuring ML-DSA-65 Across Device Classes in a Certificate-Based Batched-Verification Framework**
+> **Efficiency versus Security Level of Post-Quantum Signatures in Vehicular Networks: Measuring the NIST Lattice Signature Standard Across Device Classes**
 > Asroni, Selo Sulistyo, Sigit B. Wibowo — submitted to *Vehicular Communications*.
 
 DOI (all versions, always resolves to the latest archived version): https://doi.org/10.5281/zenodo.21805962
@@ -38,6 +38,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## Versions
 
+- v1.5.0 (Zenodo DOI 10.5281/zenodo.23640686, cited by the manuscript): retains the v1.4.5 repository snapshot (Zenodo DOI 10.5281/zenodo.23628022) and adds one archive, `v150_stage.tar.gz`, with the second-stage data: the measurements at ML-DSA-44 and ML-DSA-87, the native C benchmark, and the 180 Veins/SUMO runs with 2,256 B fragments (directory `data/veins_sumo_frag2256_20261025`, with scripts, run inputs, matrix log, raw scalar files and SHA-256 sums). **This archive is deposited on Zenodo; this GitHub mirror holds the v1.4.5 snapshot and this README update only.** Download `v150_stage.tar.gz` from the Zenodo record to reproduce the second-stage numbers.
 - v1.4.3 (24 Oct 2026): Veins/SUMO reproducibility package for the final 8,694 B PHY/MAC matrix in data/veins_sumo_package_20261024: the recovered application project (30 Sep 2026) and two earlier versions, the 120 rendered run inputs, evidence of one full 120 s smoke run, and hash records of the compiled libraries and the Veins 5.3.1 toolchain tree. Limitations are stated in data/veins_sumo_package_20261024/README_VEINS_PACKAGE.md: the sources are the recovered version, hashes were computed at assembly time, compiled libraries are not deposited, and the raw outputs of the 120 final runs are not included. The v1.4.2 data are unchanged.
 - v1.4.4 (25 Oct 2026): Rerun of the complete 120-run Veins/SUMO PHY/MAC matrix (data/veins_sumo_rerun_20261025): runner and comparison scripts, the matrix log, the raw scalar files of all 120 rerun runs (raw_scalars_120runs.tar.gz), the regenerated per-run table and summaries, and reconstructed paired-difference, sign-test and paper tables. The 120-row per-run table, the 12-cell summary and the compact table are identical to the archived ones; the other three tables were reconstructed (their original generating script is not archived) and match. Single host, not repeated on another platform.
 - v1.4.5 (25 Oct 2026): Six further x86-64 laptop runs of 23 October 2026 (A1-A3, r1-r3; data/x86_laptop_20261023): benchmark and end-to-end JSON results, logs, environment, process list, cooldown and thermal records, the original per-run SHA-256 files (all verified) and a dump of the extracted values. The runs were made under a desktop session (remote desktop) and are supplementary to the reported laptop run.
